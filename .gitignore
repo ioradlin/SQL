@@ -1,0 +1,5 @@
+spider/
+Spider2/
+.env
+spider_data/
+*.sqlite
